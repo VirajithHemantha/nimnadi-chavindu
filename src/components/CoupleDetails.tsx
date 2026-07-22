@@ -21,7 +21,7 @@ export const CoupleDetails: React.FC = () => {
             <div className="w-12 sm:w-20 h-[1px] bg-gradient-to-l from-transparent to-brand-plum/60" />
           </div>
           <h2 className="text-5xl sm:text-7xl font-names text-stone-800 tracking-tight drop-shadow-sm">
-            Apsara <span className="text-brand-plum font-light mx-2">&</span> Teshan
+            Nimnadi <span className="text-brand-plum font-light mx-2">&</span> Chavindu
           </h2>
         </motion.div>
       </div>
@@ -37,9 +37,9 @@ export const CoupleDetails: React.FC = () => {
         >
           <div className="mb-4 flex flex-col items-center lg:items-end">
             <span className="text-brand-plum uppercase tracking-[0.4em] text-[10px] font-bold mb-3 block">The Groom</span>
-            <h3 className="text-4xl sm:text-5xl font-names text-stone-800 mb-2 drop-shadow-sm">Teshan</h3>
+            <h3 className="text-4xl sm:text-5xl font-names text-stone-800 mb-2 drop-shadow-sm">Chavindu</h3>
             <p className="text-stone-700 font-century text-xs mb-2"></p>
-            <p className="text-stone-500/90 font-serif italic text-base sm:text-lg">Son of Mr. (Late) Hettiarachchi & Mrs. Hettiarachchi</p>
+            <p className="text-stone-500/90 font-serif italic text-base sm:text-lg"></p>
           </div>
           <div className="hidden lg:flex justify-end mt-8">
             <Heart className="w-6 h-6 text-brand-lavender/60 fill-brand-lavender/20 transform hover:scale-110 transition-transform cursor-pointer" />
@@ -47,7 +47,29 @@ export const CoupleDetails: React.FC = () => {
         </motion.div>
 
         {/* Center Couple Image (Arch Design) */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 1, ease: "easeOut", delay: 0.3 }}
+          className="relative w-64 h-[400px] sm:w-80 sm:h-[500px] mx-auto order-1 lg:order-2 shrink-0 group"
+        >
+          {/* Decorative Arch Border */}
+          <div className="absolute -inset-4 border border-brand-lavender/40 rounded-t-[12rem] rounded-b-3xl -z-10 group-hover:border-brand-plum/30 transition-colors duration-500" />
+          
+          <div className="w-full h-full rounded-t-[10rem] rounded-b-2xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)] relative border-4 border-white bg-brand-blush/20">
+            <img
+              src="/DSC07332.jpg.jpeg"
+              alt="Nimnadi and Chavindu"
+              className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-[2s] ease-out"
+            />
+            {/* Subtle Gradient Overlay */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+          </div>
 
+          {/* Floating Sparkles */}
+          <Sparkles className="absolute -top-6 -right-6 w-12 h-12 text-brand-lavender/40 animate-pulse hidden lg:block" />
+        </motion.div>
 
         {/* Bride Details (Right) */}
         <motion.div
@@ -59,9 +81,9 @@ export const CoupleDetails: React.FC = () => {
         >
           <div className="mb-4 flex flex-col items-center lg:items-start">
             <span className="text-brand-plum uppercase tracking-[0.4em] text-[10px] font-bold mb-3 block">The Bride</span>
-            <h3 className="text-4xl sm:text-5xl font-names text-stone-800 mb-2 drop-shadow-sm">Apsara</h3>
+            <h3 className="text-4xl sm:text-5xl font-names text-stone-800 mb-2 drop-shadow-sm">Nimnadi</h3>
             <p className="text-stone-700 font-century text-xs mb-2"></p>
-            <p className="text-stone-500/90 font-serif italic text-base sm:text-lg">Daughter of Mr. & Mrs. Ariyarathna</p>
+            <p className="text-stone-500/90 font-serif italic text-base sm:text-lg"></p>
           </div>
           <div className="hidden lg:flex justify-start mt-8">
             <Heart className="w-6 h-6 text-brand-lavender/60 fill-brand-lavender/20 transform hover:scale-110 transition-transform cursor-pointer" />

@@ -3,16 +3,16 @@ import { Heart, MapPin, Utensils, Sparkles, Clock } from 'lucide-react';
 
 const events = [
   {
-    time: '8.00 AM',
-    title: 'Church Ceremony',
-    description: 'The Mass will commence at Our Lady of Sorrows Church, Kandawala.',
+    time: 'Morning',
+    title: 'Poruwa Ceremony',
+    description: 'The Poruwa Ceremony will take place at Jetwing Kaduruketha, for family only.',
     icon: Heart,
     color: 'from-rose-400 to-rose-500'
   },
   {
-    time: '11.04 AM',
-    title: 'Poruwa Ceremony & Wedding Function',
-    description: 'Poruwa Ceremony commences at 11.04 am, followed by the wedding function at Senuri Grand Castello, Divulapitiya.',
+    time: '11:00 AM',
+    title: 'Wedding Reception',
+    description: 'Join us for the wedding reception at Royal Green Paradise Hotel, Wellawaya from 11:00 AM onwards.',
     icon: MapPin,
     color: 'from-blue-500 to-blue-600'
   },

@@ -10,20 +10,20 @@ export const Location: React.FC<LocationProps> = ({ event = 'both' }) => {
   const venues = [
     {
       id: 'ceremony',
-      name: "St. Mary's Church",
-      city: "Negombo",
-      quote: `"A beautiful and sacred place where we will unite in holy matrimony."`,
-      liveLocationUrl: "https://maps.app.goo.gl/kPtBACZFd3AcKa1u9",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Negombo%2C_St._Mary%27s_Church%2C_2025-07_CN-02.jpg",
-      label: "The Ceremony"
+      name: "Jetwing Kaduruketha",
+      city: "Wellawaya",
+      quote: `"A beautiful place where we will unite and celebrate our love."`,
+      liveLocationUrl: "https://maps.app.goo.gl/xACGPesEspwknWSA7",
+      imageUrl: "https://www.jetwinghotels.com/jetwingkaduruketha/wp-content/uploads/sites/21/2026/01/Jetwing-Kaduruketha-hotel-img-3-1200x600-1.jpg",
+      label: "The Ceremony (Family Only)"
     },
     {
       id: 'reception',
-      name: "Centrium Ballroom, Avenra Gardens",
-      city: "Negombo",
+      name: "Royal Green Paradise Hotel",
+      city: "Wellawaya",
       quote: `"A serene and elegant setting where we will celebrate our wedding function with joy and laughter."`,
-      liveLocationUrl: "https://maps.app.goo.gl/3HPomRVMHdbHUbo86",
-      imageUrl: "https://www.aha.lk/img/projects/1%20%281%291565002653.jpg",
+      liveLocationUrl: "https://maps.app.goo.gl/XQ1K42NqXdHqBH5D9",
+      imageUrl: "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmW7bSHQzfp9OAHE8aZiS34wfgj81mb9ri2HsMGSgl5XwZelmfUTNddrbHBywux59tjbJMIOGh3114iAmxToLc1WLZV4TCvVZL3OzEeINdrsaYxr94j1-1hCKNjNvTI1fRKMmtainRehxuk=w408-h306-k-no",
       label: "The Reception"
     }
   ];

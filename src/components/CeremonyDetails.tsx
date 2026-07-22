@@ -48,7 +48,7 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
                 </div>
                 <div>
                   <h4 className="font-serif text-2xl sm:text-3xl text-stone-800 group-hover:text-brand-plum transition-colors duration-500">
-                    Date: August 13, 2026
+                    Date: August 28, 2026
                   </h4>
                 </div>
               </div>
@@ -60,14 +60,11 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
                 </div>
                 <div>
                   <h4 className="font-serif text-2xl sm:text-3xl text-stone-800 mb-3 group-hover:text-brand-plum transition-colors duration-500">
-                    Church Ceremony
+                    Poruwa Ceremony (Family Only)
                   </h4>
                   <div className="space-y-1.5 text-stone-500/90 font-serif text-base sm:text-lg">
-                    <p>
-                      <span className="font-semibold text-stone-700">Time:</span> 03.30 PM
-                    </p>
                     <p className="leading-relaxed">
-                      <span className="font-semibold text-stone-700">Venue:</span> St. Mary's Church,<br className="hidden sm:block" /> Negombo
+                      <span className="font-semibold text-stone-700">Venue:</span> Jetwing Kaduruketha
                     </p>
                   </div>
                 </div>
@@ -80,14 +77,14 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
                 </div>
                 <div>
                   <h4 className="font-serif text-2xl sm:text-3xl text-stone-800 mb-3 group-hover:text-brand-plum transition-colors duration-500">
-                    Wedding Function
+                    Wedding Reception
                   </h4>
                   <div className="space-y-1.5 text-stone-500/90 font-serif text-base sm:text-lg">
                     <p>
-                      <span className="font-semibold text-stone-700">Time:</span> 06.30 PM Onwards
+                      <span className="font-semibold text-stone-700">Time:</span> 11:00 AM Onwards
                     </p>
                     <p className="leading-relaxed">
-                      <span className="font-semibold text-stone-700">Venue:</span> Centrium Ballroom, Avenra Gardens,<br className="hidden sm:block" /> Negombo
+                      <span className="font-semibold text-stone-700">Venue:</span> Royal Green Paradise Hotel,<br className="hidden sm:block" /> Wellawaya
                     </p>
                   </div>
                 </div>

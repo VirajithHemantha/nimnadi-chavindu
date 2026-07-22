@@ -1,4 +1,4 @@
-const SPREADSHEET_ID = '1IYsTHUnfOIHGcwQvoTcjOc5X2wKZJDIrqxqxXtpVpZY';
+const SPREADSHEET_ID = '1qfD3mJBcPy8G570CRnvAj_xoSzWFYgADI98z-c4XjwU';
 
 function doPost(e) {
   try {
@@ -108,4 +108,21 @@ function jsonResponse_(data) {
   return ContentService
     .createTextOutput(JSON.stringify(data))
     .setMimeType(ContentService.MimeType.JSON);
+}
+
+// Run this function once from the Apps Script editor to pre-create the sheets and headers!
+function setup() {
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  
+  const rsvpSheet = getOrCreateSheet_(ss, 'RSVP');
+  ensureHeaders_(rsvpSheet, ['Timestamp', 'Full Name', 'Guests', 'Event', 'Dietary Notes']);
+  
+  const wishSheet = getOrCreateSheet_(ss, 'WISH');
+  ensureHeaders_(wishSheet, ['Timestamp', 'Name', 'Event', 'Message']);
+  
+  // Optional: Remove default "Sheet1" if it's empty and untouched
+  const defaultSheet = ss.getSheetByName('Sheet1');
+  if (defaultSheet && defaultSheet.getLastRow() === 0 && ss.getSheets().length > 1) {
+    ss.deleteSheet(defaultSheet);
+  }
 }

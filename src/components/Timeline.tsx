@@ -3,8 +3,8 @@ import { motion } from 'motion/react';
 import { Heart, Music, Camera, Utensils, PartyPopper } from 'lucide-react';
 
 const events = [
-  { time: '08:00 AM', title: 'Church Ceremony', icon: Heart, desc: 'The Mass will commence at Our Lady of Sorrows Church, Kandawala.' },
-  { time: '11:04 AM', title: 'Poruwa Ceremony & Wedding Function', icon: PartyPopper, desc: 'Poruwa Ceremony commences at 11.04 am, followed by the wedding function at Senuri Grand Castello, Divulapitiya.' },
+  { time: 'Morning', title: 'Poruwa Ceremony', icon: Heart, desc: 'The Poruwa Ceremony will take place at Jetwing Kaduruketha, for family only.' },
+  { time: '11:00 AM', title: 'Wedding Reception', icon: PartyPopper, desc: 'Join us for the wedding reception at Royal Green Paradise Hotel, Wellawaya from 11:00 AM onwards.' },
   { time: 'July 24, 7:00 PM', title: 'Homecoming Function', icon: Utensils, desc: 'Evening celebration and dinner at Jetwing Blue, Negombo.' },
 ];
 
